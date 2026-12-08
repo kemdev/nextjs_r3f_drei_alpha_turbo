@@ -12,11 +12,11 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@react-three/fiber": "10.0.0-alpha.6",
-    "@react-spring/three": "11.0.0-beta.1",
-    "@react-three/drei": "11.0.0-alpha.7",
-    "@react-three/eslint-plugin": "1.0.0-alpha.6",
-    "@react-three/tsl": "10.0.0-alpha.6",
+    "@react-spring/three": "^11.0.0-beta.3",
+    "@react-three/drei": "11.0.0-alpha.8",
+    "@react-three/eslint-plugin": "^1.0.0-beta.1",
+    "@react-three/fiber": "^10.0.0-beta.1",
+    "@react-three/tsl": "^10.0.0-beta.1",
     "@tailwindcss/postcss": "^4.3.5",
     "lucide-react": "^1.75.0",
     "next": "^16.4.5",
@@ -28,7 +28,7 @@
   },
   "overrides": {
     "@react-spring/three": {
-      "@react-three/fiber": "10.0.0-alpha.6"
+      "@react-three/fiber": "10.0.0-beta.1"
     }
   },
   "devDependencies": {
